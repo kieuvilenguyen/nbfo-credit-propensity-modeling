@@ -1,0 +1,35 @@
+# Ignored Data Directory (Confidential Banking Datasets)
+data/raw/*
+data/processed/*
+
+# Preserve directory structure but ignore content
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Jupyter Notebook Checkpoints & Cache
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+.local/
+
+# Python Cache and Compiled Files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+ENV_DIR/
+
+# Operating System Metadata
+.DS_Store
+.DS_Store?
+ehthumbs.db
+Thumbs.db
+Icon?
+# Ignore large PDF booklets
+docs/*.pdf
